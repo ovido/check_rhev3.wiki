@@ -465,8 +465,8 @@ Example:
 Now that you know how to use this plugin using the command line, here's a short description on how to integrate it into Icinga/Nagios.
 
 For details see Icinga and Nagios documentation available on:
-​*  http://docs.icinga.org/latest/en/hostchecks.html
-​*  http://docs.icinga.org/latest/en/servicechecks.html
+* ​http://docs.icinga.org/latest/en/hostchecks.html
+* ​http://docs.icinga.org/latest/en/servicechecks.html
 
 ### Command
 
