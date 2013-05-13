@@ -1,0 +1,1 @@
+Welcome to the check_rhev3 wiki!
