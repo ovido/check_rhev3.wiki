@@ -9,9 +9,11 @@ The following checks can be performed by this plugin:
 *  -vv: verbose Mode
 *  -vvv: debug Mode
 *  -p \<port\>: Port of REST-API (default: 8443)
+*  --ca-file: Path to RHEV-CA
 *  -A \<api\>: REST-API path (default: /api)
 *  -a \<User\>@\<Domain\>:\<Password\>: Authentication credentials
 *  -f \<Auth file\>: Authentication file
+*  -o: Use cookie based authenticaticated sessions (requires RHEV >= 3.1)
 *  -t \<timeout\>: Seconds before connection times out (default: 15)
 *  -w \<warn\>: warning value
 *  -c \<crit\>: critical value
@@ -287,6 +289,10 @@ Get the status of all network interfaces:
 
     -l network -s status
 
+Specify a network interface:
+
+    -l network -s status -n <nic>
+
 Hint: If you don't specify a subcheck with -s, the nic status of this host will be checked.
 
 Example:
@@ -294,6 +300,8 @@ Example:
     $ check_rhev3 -H rhevm -a admin@internal:password -R rhevh -l network -s status
     RHEV OK: Hosts ok - 2/2 Nics with state Active|nics=2;2;2;0;
 
+    $ check_rhev3 -H rhevm -a admin@internal:password -R rhevh -l network -s status -n eth0
+    RHEV OK: Hosts ok - 1/1 Nics with state Active|nics=1;1;1;0;
 
 ### Host Network traffic
 
@@ -301,12 +309,19 @@ Get the network traffic of all nics in Mbit/s:
 
     -l network -s traffic [-w <warn>] [-c <crit>]
 
+Specify a network interface:
+
+    -l network -s traffic -n <nic> [-w <warn>] [-c <crit>]
+
 You can optional specifiy a warning and critical value. If you don't specify it, a default value of 500 (warning) and 700 (critical) is used.
 
 Example:
 
-    check_rhev3 -H rhevm -a admin@internal:password -R rhevh -l network -s traffic -w 2048 -c 3062
+    $ check_rhev3 -H rhevm -a admin@internal:password -R rhevh -l network -s traffic -w 2048 -c 3062
     RHEV OK: traffic ok - eth0: 0 Mbit/s eth1: 0 Mbit/s |traffic_eth0=0MB;62.5;87.5;0; traffic_eth1=0MB;62.5;87.5;0;
+
+    $ check_rhev3 -H rhevm -a admin@internal:password -R rhevh -l network -s traffic -w 2048 -c 3062 -n eth0
+    RHEV OK: traffic ok - eth0: 0 Mbit/s |traffic_eth0=0MB;62.5;87.5;0;
 
 
 ## Storagedomain Checks
@@ -412,6 +427,10 @@ Example:
 Get network traffic in MBit/s with:
 
     -l network -s traffic
+
+Specify a nic with:
+
+    -l network -s traffic -n <nic>
 
 You can optional specifiy a warning and critical value. If you don't specify it, a default value of 500 (warning) and 700 (critical) is used.
 
