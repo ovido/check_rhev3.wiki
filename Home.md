@@ -1,1 +1,34 @@
-Welcome to the check_rhev3 wiki!
+This plugin for Icinga/Nagios is used to monitor a variety of a RHEV and oVirt environement including datacenters, clusters, hosts, vms, vm pools and storage domains.
+
+## Download
+
+check_rhev3 is released under GPL ​http://www.gnu.org/licenses/gpl.txt
+
+You can download the latest stable version from this page: https://github.com/ovido/check_rhev3/wiki/Download
+
+The latest code can be cloned from Github.
+
+Please report any issues, bugs or feature requests by creating a ticket ​[here](https://github.com/ovido/check_rhev3/issues).
+
+## Documentation
+
+Detailed documentation for this plugin can be found here:
+
+* https://github.com/ovido/check_rhev3/wiki/Installation-Documentation: Read detailed installation instructions
+* https://github.com/ovido/check_rhev3/wiki/Usage-Documention: Read detailed documentation on how to use with Nagios or Icinga
+* Send E-Mail to r.koch@ovido.at for questions 
+
+## Support
+
+Professional support and consulting is available via ​https://ovido.at
+
+## Contribute
+
+You can contribute to this project in various ways:
+
+Use this plugin and report your experience
+* Help by spreading the plugin on blogs and forums
+* Create a ticket for feature requests if you miss a feature ​[here](https://github.com/ovido/check_rhev3/issues)
+* If you find a bug, please report it by creating a new ticket ​[here](https://github.com/ovido/check_rhev3/issues)
+* Fork reposity and pull code if you added new feature or fixed bugs
+* Update the documentation in this wiki 
