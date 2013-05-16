@@ -1,4 +1,4 @@
-check_rhev3 1.2.0 was released on May 16th, 2013 - see [Release Notes](https://raw.github.com/ovido/check_rhev3/check_rhev3-1.2/Release) and [Changelog](https://raw.github.com/ovido/check_rhev3/check_rhev3-1.2/Changelog) for details.
+check_rhev3 1.2.0 was released on May 16th, 2013 - see [Release Notes](https://raw.github.com/ovido/check_rhev3/check_rhev3-1.2/Release) and [Changelog](https://raw.github.com/ovido/check_rhev3/check_rhev3-1.2/ChangeLog) for details.
 
 ## Installation
 
@@ -9,6 +9,16 @@ Read [usage documentation on](https://github.com/ovido/check_rhev3/wiki/Usage-Do
 ## Download of packages
 
 The following tables provides information and links to download locations:
+
+
+### check_rhev3 1.2
+Distribution | Release | Arch | check_rhev3 | MD5 Sum
+-------------|---------|------|-------------|--------
+Red Hat Enterprise Linux | 6 | i686 | RPM: ​[nagios-plugins-rhev3-1.2-1.el6.i686.rpm](https://labs.ovido.at/download/check_rhev3/nagios-plugins-rhev3-1.2-1.el6.i686.rpm) | MD5: de76c278e7afc0b1c28aa2ba02e34ca0
+Red Hat Enterprise Linux | 6 | x86_64 |	RPM: ​[nagios-plugins-rhev3-1.2-1.el6.x86_64.rpm](https://labs.ovido.at/download/check_rhev3/nagios-plugins-rhev3-1.2-1.el6.x86_64.rpm) | MD5: e4264c29ad7d97c929ead12fbc7efa21
+CentOS | 6 | i686 | RPM: ​[nagios-plugins-rhev3-1.2-1.el6.i686.rpm](https://labs.ovido.at/download/check_rhev3/nagios-plugins-rhev3-1.2-1.el6.i686.rpm) | MD5: de76c278e7afc0b1c28aa2ba02e34ca0
+CentOS | 6 | x86_64 | RPM: ​[nagios-plugins-rhev3-1.2-1.el6.x86_64.rpm](https://labs.ovido.at/download/check_rhev3/nagios-plugins-rhev3-1.2-1.el6.x86_64.rpm) | MD5: e4264c29ad7d97c929ead12fbc7efa21
+other | | | Source: [​check_rhev3-1.2.tar.gz](https://labs.ovido.at/download/check_rhev3/check_rhev3-1.2.tar.gz) | MD5: 0c848eefb2c48dd70177c7d8714eabc2
 
 ### check_rhev3 1.1
 Distribution | Release | Arch | check_rhev3 | MD5 Sum
