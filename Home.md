@@ -15,7 +15,7 @@ Please report any issues, bugs or feature requests by creating a ticket ​[here
 Detailed documentation for this plugin can be found here:
 
 * [Installation Documentation](https://github.com/ovido/check_rhev3/wiki/Installation-Documentation): Read detailed installation instructions
-* [Usage Documentation](https://github.com/ovido/check_rhev3/wiki/Usage-Documention): Read detailed documentation on how to use with Nagios or Icinga
+* [Usage Documentation](https://github.com/ovido/check_rhev3/wiki/Usage-Documentation): Read detailed documentation on how to use with Nagios or Icinga
 * Send E-Mail to r.koch@ovido.at for questions 
 
 ## Support
