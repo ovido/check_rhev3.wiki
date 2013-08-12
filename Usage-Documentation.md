@@ -1,7 +1,10 @@
  All RHEV Checks are executed via RHEV REST-API, so the following requirements must be met:
 
 * HTTPS connection from Monitoring server to RHEV Manager (default: TCP/8443)
-* RHEV Admin user for REST-API login 
+* User for REST-API login
+  - RHEV 3.0/oVirt 3.0: only admin@internal or another admin user can connect to REST-API
+  - RHEV 3.1/oVirt 3.1 (and newer): create Admin-role with "Login Permissions" and assign to this user
+  - oVirt 3.3: add role "viewer" to this user
 
 The following checks can be performed by this plugin:
 
