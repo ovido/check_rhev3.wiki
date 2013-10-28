@@ -16,13 +16,11 @@ The following checks can be performed by this plugin:
 *  -A \<api\>: REST-API path (default: /api)
 *  -a \<User\>@\<Domain\>:\<Password\>: Authentication credentials
 *  -f \<Auth file\>: Authentication file
-*  -o: Use cookie based authenticaticated sessions (requires RHEV >= 3.1)
 *  -t \<timeout\>: Seconds before connection times out (default: 15)
 *  -w \<warn\>: warning value
 *  -c \<crit\>: critical value
 *  -V: display version of plugin and exit
 *  -h: Print detailed help screen 
-
 
 Authentication can be done either with -a
 
@@ -36,6 +34,11 @@ Syntax of auth file must be:
 
     username=<User>@<Domain>
     password=<Password>
+
+### Deprecated options since check_rhev3 1.3 (and newer):
+*  -o: Use cookie based authenticaticated sessions (requires RHEV >= 3.1)
+
+Cookie based authentication will be used with version 1.3 (and newer) per default. See https://github.com/ovido/check_rhev3/issues/1 for details.
 
 ## Datacenter Checks
 
