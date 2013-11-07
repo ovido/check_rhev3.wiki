@@ -56,7 +56,7 @@ For example you have 3 datacenters with the following names:
 
 Depending on your -D argument you can monitor a specific, multiple or all datacenters:
 
-*  -D : monitor all datacenters (testing, production01 and production02)
+*  -D * : monitor all datacenters (testing, production01 and production02)
 *  -D production* : monitor all production* datacenters (production01 and production02)
 *  -D production01: monitor only production01 datacenter 
 
@@ -131,7 +131,7 @@ For example you have 3 cluster with the following names:
 
 Depending on your -C argument you can monitor a specific, multiple or all cluster:
 
-*  -C : monitor all clusters (testing, production01 and production02)
+*  -C * : monitor all clusters (testing, production01 and production02)
 *  -C production* : monitor all production* cluster (production01 and production02)
 *  -C production01: monitor only production01 cluster 
 
@@ -196,7 +196,7 @@ For example you have 3 hosts with the following names:
 
 Depending on your -R argument you can monitor a specific, multiple or all hosts:
 
-*  -R : monitor all hosts (rhev-test01, rhev-prod02 and rhev-prod03)
+*  -R * : monitor all hosts (rhev-test01, rhev-prod02 and rhev-prod03)
 *  -R rhev-prod* : monitor all rhev-prod* hosts (rhev-prod01 and rhev-prod02)
 *  -R rhev-prod01: monitor only rhev-prod01 host 
 
@@ -329,6 +329,23 @@ Example:
     $ check_rhev3 -H rhevm -a admin@internal:password -R rhevh -l network -s traffic -w 2048 -c 3062 -n eth0
     RHEV OK: traffic ok - eth0: 0 Mbit/s |traffic_eth0=0MB;62.5;87.5;0;
 
+### Host Network errors
+
+Get the network errors of all nics:
+
+    -l network -s errors [-w <warn>] [-c <crit>]
+
+Specify a network interface:
+
+    -l network -s errors -n <nic> [-w <warn>] [-c <crit>]
+
+You can optional specifiy a warning and critical value.
+
+Example:
+
+    $ check_rhev3 -H rhevm -a admin@internal:password -R rhevh -l network -s errors -w 5 -c 10 -n eth0
+    RHEV OK: errors ok - eth0: 0 Errors (rhevh) |errors_eth0=0c;5;10;0;
+
 
 ## Storagedomain Checks
 
@@ -346,7 +363,7 @@ For example you have 3 storagedomains with the following names:
 
 Depending on your -S argument you can monitor a specific, multiple or all storagedomains:
 
-*  -S : monitor all storagedomains (isos, exports, iscsi01)
+*  -S * : monitor all storagedomains (isos, exports, iscsi01)
 *  -S is* : monitor all is* storagedomains (isos and iscsi01)
 *  -S iscsi01: monitor only iscsi01 storagedomain 
 
@@ -381,7 +398,7 @@ For example you have 3 vms with the following names:
 
 Depending on your -M argument you can monitor a specific, multiple or all VMs:
 
-*  -M : monitor all VMs (rhev-test01, rhev-prod02 and rhev-prod03)
+*  -M * : monitor all VMs (rhev-test01, rhev-prod02 and rhev-prod03)
 *  -M rhev-prod* : monitor all rhev-prod* VMs (rhev-prod01 and rhev-prod02)
 *  -M rhev-prod01: monitor only rhev-prod01 VM 
 
@@ -448,6 +465,24 @@ Example:
     RHEV OK: traffic ok - nic1: 0 Mbit/s (vm) |traffic_nic1=0MB;62.5;87.5;0;
 
 
+### VM Network errors
+
+Get the network errors of all nics:
+
+    -l network -s errors [-w <warn>] [-c <crit>]
+
+Specify a network interface:
+
+    -l network -s errors -n <nic> [-w <warn>] [-c <crit>]
+
+You can optional specifiy a warning and critical value.
+
+Example:
+
+    $ check_rhev3 -H rhevm -a admin@internal:password -M vm -l network -s errors -w 5 -c 10
+    RHEV OK: errors ok - nic1: 0 Errors (vm) |errors_nic1=0c;5;10;0;
+
+
 ## Virtual Machine Pool Checks
 
 VM Pool checks are executed generally in the following way:
@@ -464,7 +499,7 @@ For example you have 3 VM Pools with the following names:
 
 Depending on your -P argument you can monitor a specific, multiple or all VM Pools:
 
-*  -P : monitor all VM Pools (rhev-test01, rhev-prod02 and rhev-prod03)
+*  -P * : monitor all VM Pools (rhev-test01, rhev-prod02 and rhev-prod03)
 *  -P rhev-prod* : monitor all rhev-prod* VM Pools (rhev-prod01 and rhev-prod02)
 *  -P rhev-prod01: monitor only rhev-prod01 VM Pool 
 
