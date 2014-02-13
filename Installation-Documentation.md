@@ -85,3 +85,15 @@ For example:
 ## Install from Github
 
 If you want the newest (unstable) version of this plugin you can Checkout from Github and compile and install it as described under Install from Source Code.
+
+After checking out the plugin you have to run aclocal, autoconf and automake first to create configure script and Makefiles:
+
+    $ aclocal
+    $ autoconf
+    $ automake --add-missing
+
+Afterwards you can proceed with compiling and installing as described under Install from Source Code.
+
+If you're using RHEL 5/6 or CentOS you need the following package to be able to run configure, which can be found in EPEL repository:
+
+    # yum install autoconf-archive
