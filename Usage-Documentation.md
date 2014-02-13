@@ -1,6 +1,6 @@
  All RHEV Checks are executed via RHEV REST-API, so the following requirements must be met:
 
-* HTTPS connection from Monitoring server to RHEV Manager (default: TCP/8443)
+* HTTPS connection from Monitoring server to RHEV Manager (default: TCP/443)
 * User for REST-API login
   - RHEV 3.0/oVirt 3.0: only admin@internal or another admin user can connect to REST-API
   - RHEV 3.1/oVirt 3.1 (and newer): create Admin-role with "Login Permissions" and assign to this user
@@ -11,7 +11,10 @@ The following checks can be performed by this plugin:
 ## General Options
 *  -vv: verbose Mode
 *  -vvv: debug Mode
-*  -p \<port\>: Port of REST-API (default: 8443)
+*  -p \<port\>: Port of REST-API (default: 443)
+
+Note that check_rhev3 <= 1.3 uses 8443 as default port and check_rhev3 >= 1.4 uses 443
+
 *  --ca-file: Path to RHEV-CA
 *  -A \<api\>: REST-API path (default: /api)
 *  -a \<User\>@\<Domain\>:\<Password\>: Authentication credentials
