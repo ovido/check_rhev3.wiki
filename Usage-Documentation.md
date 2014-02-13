@@ -224,7 +224,7 @@ Get the load usage (5min average) of your host with the following option:
 
     -l load [-w <warn>] [-c <crit>]
 
-You can optional specifiy a warning and critical value. If you don't specify it, a default value of 2 (warning) and 4 (critical) is used.
+You can optional specifiy a warning and critical value. If you don't specify it, the default value for warning equals the number of CPU cores and critical equals twice the number of CPU cures. E.g. you have 2 4-core CPUs, the default warning value is 8 and the default critical value is 16.
 
 Example:
 
