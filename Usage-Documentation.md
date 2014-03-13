@@ -218,6 +218,23 @@ Example:
     RHEV OK: Hosts ok - 1/1 Hosts with state UP|Hosts=1;1;1;0;
 
 
+### Host VM Status
+
+Get the status of the vms running on this host(s) with the following option:
+
+    -l vms
+
+Example:
+
+    $ check_rhev3 -H rhevm -a admin@internal:password -R rhevh -l vms
+    RHEV CRITICAL: Vms critical - 4/41 Vms with state UP
+
+If you specify -v (verbose) you see more detailed information:
+
+    $ check_rhev3 -H rhevm -a admin@internal:password -R -l vms -v
+    RHEV CRITICAL: Vms critical - 4/41 Vms with state UP [Details: 4 up, 1 suspended, 36 down]
+
+
 ### Host Load
 
 Get the load usage (5min average) of your host with the following option:
