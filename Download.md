@@ -1,1 +1,1 @@
-https://github.com/ovido/check_rhev3/releases/tag/check_rhev3-1.2.1
+https://github.com/ovido/check_rhev3/releases/tag/check_rhev3-1.5
