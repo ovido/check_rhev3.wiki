@@ -4,7 +4,7 @@ This plugin for Icinga/Nagios is used to monitor a variety of a RHEV and oVirt e
 
 check_rhev3 is released under GPL ​http://www.gnu.org/licenses/gpl.txt
 
-You can download the latest stable version from this page: https://github.com/ovido/check_rhev3/releases/tag/check_rhev3-1.3
+You can download the latest stable version from this page: https://github.com/ovido/check_rhev3/releases/tag/check_rhev3-1.5
 
 The latest code can be cloned from Github.
 
@@ -16,11 +16,11 @@ Detailed documentation for this plugin can be found here:
 
 * [Installation Documentation](https://github.com/ovido/check_rhev3/wiki/Installation-Documentation): Read detailed installation instructions
 * [Usage Documentation](https://github.com/ovido/check_rhev3/wiki/Usage-Documentation): Read detailed documentation on how to use with Nagios or Icinga
-* Send E-Mail to r.koch@ovido.at for questions 
+* Send E-Mail to rkoch@rk-it.at for questions 
 
 ## Support
 
-Professional support and consulting is available via ​https://ovido.at
+Professional support and consulting is available from Rene Koch <rkoch@rk-it.at>
 
 ## Contribute
 
