@@ -117,6 +117,19 @@ Example:
     $ check_rhev3 -H rhevm -a admin@internal:password -D default -l storage -s usage -w 60 -c 80
     RHEV WARNING: storage warning - 70.90% used (Default-iscsi) |storage_Default-iscsi=70.90%;60;80;0;
 
+### Datacenter Storagedomain overall usage
+
+Get the overall used disk space of all attached storagedomains:
+
+    -l storage -s overall-usage [-w <warn> ] [-c <crit>]
+
+You can optional specifiy a warning and critical value. If you don't specify it, a default value of 60% (warning) and 80% (critical) is used.
+
+Example:
+
+    $ check_rhev3 -H rhevm -a admin@internal:password -D default -l storage -s overall-usage -w 60 -c 80
+    RHEV WARNING: storage warning - 70.90% used (default) |ovstorage=70.90%;60;80;0;
+
 
 ## Cluster Checks
 
