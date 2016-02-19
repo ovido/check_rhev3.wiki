@@ -20,7 +20,7 @@ Most distributions provide these modules with packages:
 
     # apt-get install libwww-perl libcrypt-ssleay-perl libxml-simple-perl
 
-### Fedora 16-18
+### Fedora, Red Hat Enterprise Linux 7
 
     # yum install perl-libwww-perl perl-LWP-Protocol-https perl-HTTP-Message perl-XML-Simple
 
@@ -42,8 +42,6 @@ Of course you also need Perl and a monitoring tool like Icinga or Nagios.
 Installing this plugin via RPM is quite simple:
 
     # yum localinstall nagios-plugins-rhev3.rpm
-
-ovido is providing PRMs for Red Hat Enterprise Linux 6.
 
 For other RPM-based distributions you can easily create an RPM with the shipped SPEC-file.
 
@@ -94,6 +92,6 @@ After checking out the plugin you have to run aclocal, autoconf and automake fir
 
 Afterwards you can proceed with compiling and installing as described under Install from Source Code.
 
-If you're using RHEL 5/6 or CentOS you need the following package to be able to run configure, which can be found in EPEL repository:
+If you're using RHEL 5/6/7 or CentOS 5/6/7 you need the following package to be able to run configure, which can be found in EPEL repository:
 
     # yum install autoconf-archive
